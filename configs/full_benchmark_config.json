@@ -1,0 +1,9 @@
+{
+  "_comment": "Full benchmark config: comprehensive analysis. WARNING: up to ~800 experiments. With reference_length=20000 and the academic O(n^2 log n) SA, total runtime can exceed 30 minutes. Reduce or comment out values as needed.",
+  "reference_lengths": [1000, 2500, 5000, 10000, 20000],
+  "num_reads": [50, 100, 250, 500],
+  "read_lengths": [25, 50, 75, 100, 150],
+  "error_rates": [0.0, 0.01, 0.02, 0.05],
+  "seeds": [42, 123],
+  "run_naive": true
+}

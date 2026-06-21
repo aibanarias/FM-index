@@ -1,0 +1,32 @@
+[
+  {
+    "name": "ecoli_k12",
+    "organism": "Escherichia coli K-12 MG1655",
+    "accession": "NC_000913.3",
+    "source": "NCBI RefSeq / GenBank",
+    "path": "data/reference/ecoli_k12_mg1655_NC_000913_3.fasta",
+    "max_length": 5000,
+    "role": "main_reference_prefix_benchmark",
+    "description": "Referencia bacteriana principal. Se usa un prefijo de 5,000 bp para el benchmark base (SA O(n² log n))."
+  },
+  {
+    "name": "phix174",
+    "organism": "Escherichia phage phiX174",
+    "accession": "NC_001422.1",
+    "source": "NCBI RefSeq / GenBank",
+    "path": "data/reference/phix174_NC_001422_1.fasta",
+    "max_length": null,
+    "role": "small_complete_reference",
+    "description": "Fago de 5,386 bp — permite benchmark completo sobre el genoma entero sin truncado relevante para el SA O(n² log n)."
+  },
+  {
+    "name": "lambda_phage",
+    "organism": "Enterobacteria phage lambda",
+    "accession": "NC_001416.1",
+    "source": "NCBI RefSeq / GenBank",
+    "path": "data/reference/lambda_NC_001416_1.fasta",
+    "max_length": 5000,
+    "role": "medium_reference_controlled_prefix",
+    "description": "Fago lambda de 48,502 bp. Se usa un prefijo de 5,000 bp para mantener el benchmark ligero con el SA O(n² log n)."
+  }
+]

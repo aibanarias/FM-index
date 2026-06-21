@@ -1,0 +1,13 @@
+reference_name,organism,accession,reference_length,gc_content,n_count,num_reads,read_length,error_rate,build_time_seconds,fm_mapping_time_seconds,naive_mapping_time_seconds,speedup,precision,recall,f1,multi_hit_rate,memory_peak_mb,notes
+ecoli_k12,Escherichia coli K-12 MG1655,NC_000913.3,5000,0.5302,0,100,50,0.0,0.029907,0.005328,0.798992,149.961,1.0,1.0,1.0,0.0,12.383,correctness_verified
+ecoli_k12,Escherichia coli K-12 MG1655,NC_000913.3,5000,0.5302,0,100,50,0.02,0.028658,0.004141,0.99324,239.855,1.0,0.43,0.6014,0.0,12.383,error_rate=0.02:reduced_recall_expected_exact_search
+ecoli_k12,Escherichia coli K-12 MG1655,NC_000913.3,5000,0.5302,0,100,100,0.0,0.02863,0.009894,0.798178,80.673,1.0,1.0,1.0,0.0,12.383,correctness_verified
+ecoli_k12,Escherichia coli K-12 MG1655,NC_000913.3,5000,0.5302,0,100,100,0.02,0.0285,0.005492,1.059932,192.996,1.0,0.13,0.2301,0.0,12.383,error_rate=0.02:reduced_recall_expected_exact_search
+phix174,Escherichia phage phiX174,NC_001422.1,5386,0.4476,0,100,50,0.0,0.031161,0.005519,0.897173,162.561,1.0,1.0,1.0,0.0,14.331,correctness_verified
+phix174,Escherichia phage phiX174,NC_001422.1,5386,0.4476,0,100,50,0.02,0.03108,0.004425,1.075808,243.12,1.0,0.43,0.6014,0.0,14.331,error_rate=0.02:reduced_recall_expected_exact_search
+phix174,Escherichia phage phiX174,NC_001422.1,5386,0.4476,0,100,100,0.0,0.030925,0.009954,0.871969,87.6,1.0,1.0,1.0,0.0,14.331,correctness_verified
+phix174,Escherichia phage phiX174,NC_001422.1,5386,0.4476,0,100,100,0.02,0.030814,0.005397,1.143051,211.794,1.0,0.15,0.2609,0.0,14.331,error_rate=0.02:reduced_recall_expected_exact_search
+lambda_phage,Enterobacteria phage lambda,NC_001416.1,5000,0.5596,0,100,50,0.0,0.028587,0.005463,0.802116,146.827,1.0,1.0,1.0,0.0,12.383,correctness_verified
+lambda_phage,Enterobacteria phage lambda,NC_001416.1,5000,0.5596,0,100,50,0.02,0.028574,0.004514,0.994512,220.317,1.0,0.43,0.6014,0.0,12.383,error_rate=0.02:reduced_recall_expected_exact_search
+lambda_phage,Enterobacteria phage lambda,NC_001416.1,5000,0.5596,0,100,100,0.0,0.02889,0.009969,0.79796,80.044,1.0,1.0,1.0,0.0,12.383,correctness_verified
+lambda_phage,Enterobacteria phage lambda,NC_001416.1,5000,0.5596,0,100,100,0.02,0.028436,0.005407,1.071248,198.122,1.0,0.13,0.2301,0.0,12.383,error_rate=0.02:reduced_recall_expected_exact_search

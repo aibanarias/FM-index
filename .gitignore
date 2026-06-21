@@ -1,0 +1,80 @@
+# ─── Entornos virtuales ───────────────────────────────────────────────────────
+venv/
+.venv/
+.venv_test_audit/
+env/
+
+# ─── Python bytecode ──────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# ─── Datos generados (reproducibles con run_all.sh) ───────────────────────────
+# Referencia oficial (grande, 4.6 Mbp o 50 Kbp según truncado)
+data/reference/
+
+# Reads sintéticas (se regeneran con simulate_reads.py)
+data/synthetic/
+
+# ─── Artefactos del pipeline ──────────────────────────────────────────────────
+# Índices FM (binarios grandes, se reconstruyen con build_index.py)
+results/index/
+
+# Ficheros de mapeo intermedios (se regeneran con map_reads.py)
+results/mappings/
+
+# Logs del pipeline demo (se regeneran con run_all.sh)
+results/logs/demo_*.json
+
+# ─── Lo que SÍ se versiona en results/ ───────────────────────────────────────
+# Los siguientes se mantienen (evidencia del benchmark y visualización):
+#   results/logs/benchmark_results.csv
+#   results/logs/benchmark_summary.md
+#   results/plots/*.png
+#   results/plots/README.md
+# No añadir reglas negativas aquí — la inclusión por defecto cubre estos.
+
+# ─── Benchmark completo (demasiado pesado para el repo) ──────────────────────
+results/logs/full_benchmark_results.csv
+results/logs/full_benchmark_summary.md
+
+# ─── Archivos no incluidos en la entrega pública ─────────────────────────────
+# Notas internas de desarrollo (no forman parte de la entrega)
+ANALISIS_REPOSITORIO.md
+ESTADO_INICIAL.md
+CHANGELOG_ADAPTACION.md
+docs/adaptacion_suffixaligner.md
+legacy/
+
+# Borradores y ficheros de prueba locales (no versionados)
+Indexing.py
+Mapping.py
+example1.fasta
+Read_example1.fastq
+
+# ─── IDEs y editores ──────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ─── Claude Code ──────────────────────────────────────────────────────────────
+.claude/
+
+# ─── Presentaciones (no pertenecen al repo de código) ─────────────────────────
+*.pptx
+
+# ─── Node / slides ────────────────────────────────────────────────────────────
+node_modules/
+slides/node_modules/
+
+# ─── Misc ─────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.egg-info/
+dist/
+build/
+*.zip
+*.tmp

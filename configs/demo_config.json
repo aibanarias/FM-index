@@ -1,0 +1,9 @@
+{
+  "_comment": "Demo config: fast run for validation (< 10 s). See full_benchmark_config.json for comprehensive analysis.",
+  "reference_lengths": [1000, 2500, 5000],
+  "num_reads": [20, 50, 100],
+  "read_lengths": [50, 100],
+  "error_rates": [0.0, 0.02],
+  "seeds": [42],
+  "run_naive": true
+}
